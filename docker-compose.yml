@@ -1,0 +1,12 @@
+services:
+  app:
+    build: .
+    volumes:
+      - .:/app
+    ports:
+      - "9126:9126"
+    environment:
+      - PORT=9126
+    stdin_open: true
+    tty: true
+    restart: always
